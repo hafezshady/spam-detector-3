@@ -1,0 +1,1 @@
+Download the UCI SMS Spam Collection dataset. Put the original tab-separated file named 'SMSSpamCollection' here, or put a compatible CSV named 'spam.csv' here. Dataset download: https://archive.ics.uci.edu/dataset/228/sms+spam+collection
